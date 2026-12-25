@@ -11,15 +11,19 @@ Inspired by [`niedev/RTranslator`](https://github.com/niedev/RTranslator) (Apach
 
 ## Demos (iPhone 16 Pro · Dark Mode · Airplane Mode)
 
-| Home (6 Offline Modes) | Face-to-Face (EN → ZH + Piper TTS) | All 3 Engines Cached On-Device |
-| --- | --- | --- |
-| ![VTranslator Home in Airplane Mode](docs/media/home_airplane.png) | ![Face-to-Face translation in Airplane Mode](docs/media/face_to_face_airplane.png) | ![Qwen3-ASR, Hy-MT3, and Piper cached on iPhone 16 Pro](docs/media/models_cached_airplane.png) |
+| Home (6 Offline Modes) | Face-to-Face (EN → ZH + Piper TTS) | Screenshot OCR Overlay | Copy Island (Dynamic Island) |
+| --- | --- | --- | --- |
+| ![VTranslator Home in Airplane Mode](docs/media/home_airplane.png) | ![Face-to-Face translation in Airplane Mode](docs/media/face_to_face_airplane.png) | ![Screenshot OCR overlay in Airplane Mode](docs/media/screenshot_ocr_airplane.png) | ![Copy Island result from Apple Notes in Airplane Mode](docs/media/copy_island_airplane.png) |
 
 **Uncut Airplane Mode recordings** (hosted on [Release `v1.0.2-oss`](https://github.com/vanch007/VTranslator/releases/tag/v1.0.2-oss)):
-- [`demo1_face_to_face_15s.mp4`](https://github.com/vanch007/VTranslator/releases/download/v1.0.2-oss/demo1_face_to_face_15s.mp4) (`11.9 s`, `720×1566`, `20 fps`) — Live spoken English → Chinese Face-to-Face translation + local Piper TTS playback with Airplane Mode ON.
-- [`demo2_text_and_models_15s.mp4`](https://github.com/vanch007/VTranslator/releases/download/v1.0.2-oss/demo2_text_and_models_15s.mp4) (`15.0 s`, `720×1566`, `20 fps`) — Cached 3-engine stack (`2.97 GB` model cache), Settings (`Copy Island`, `Action Button Screenshot`), Home modes, and offline Text Translation.
+- [`demo1_face_to_face_15s.mp4`](https://github.com/vanch007/VTranslator/releases/download/v1.0.2-oss/demo1_face_to_face_15s.mp4) (`11.9 s`, `720×1566`, `20 fps`, `193 KB`) — Live spoken English → Chinese Face-to-Face translation + local Piper TTS playback with Airplane Mode ON.
+- [`demo2_text_and_models_15s.mp4`](https://github.com/vanch007/VTranslator/releases/download/v1.0.2-oss/demo2_text_and_models_15s.mp4) (`15.0 s`, `720×1566`, `20 fps`, `564 KB`) — Cached 3-engine stack (`2.97 GB` model cache), Settings (`Copy Island`, `Action Button Screenshot`), Home modes, and offline Text Translation.
+- [`demo3_screenshot_translate_15s.mp4`](https://github.com/vanch007/VTranslator/releases/download/v1.0.2-oss/demo3_screenshot_translate_15s.mp4) (`14.8 s`, `720×1566`, `20 fps`, `485 KB`) — Pending Shortcut screenshot handoff → Vision OCR + `Hy-MT3 1.8B 4bit` opaque overlay → `Original` / `Overlay` / `Reader` mode toggles in Airplane Mode. *(Known real-world OCR quirk captured honestly: on this synthetic dark card, `Kyoto` read as `voto`, 1 of 5 blocks was skipped by the chat-bubble grouper, and `boarding` translated as `登机`.)*
+- [`demo4_copy_island_15s.mp4`](https://github.com/vanch007/VTranslator/releases/download/v1.0.2-oss/demo4_copy_island_15s.mp4) (`11.5 s`, `720×1566`, `20 fps`, `743 KB`) — Copy a full English paragraph inside Apple Notes → tap the Dynamic Island `A/文` pill → approve iOS `Allow Paste` → instant offline **Copy Island** Chinese translation + Copy/Speak/Hold-to-reply.
 
-*(Note: In the pre-release phone build shown in the screenshot, the `Hy-MT3 1.8B 4bit` card still displays an older `Unbenchmarked` label; `ModelManager.swift` in this repo is updated with the 2026-12-25 measured footprint: `~0.8 GB` ASR, `~1.2 GB` translation.)*
+![All 3 engines cached on iPhone 16 Pro in Airplane Mode](docs/media/models_cached_airplane.png)
+
+*(Note: In the pre-release phone build shown above, the `Hy-MT3 1.8B 4bit` card still displays an older `Unbenchmarked` label; `ModelManager.swift` in this repo is updated with the 2026-12-25 measured footprint: `~0.8 GB` ASR, `~1.2 GB` translation.)*
 
 ---
 
