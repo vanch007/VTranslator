@@ -1,0 +1,191 @@
+run,stage,model,language,elapsed_ms,phonon_first_chunk_ms,thermal_state,observation
+1,LOAD,moonshine/tiny-streaming-zh,,83,,0,LOAD moonshine/tiny-streaming-zh ms=83
+1,ASR,moonshine/tiny-streaming-zh,zh,261,,0,"ASR moonshine/tiny-streaming-zh zh #1 ms=261 partials=6 samples=74034 你好,这是Li Translator中文语音识别测试。"
+1,ASR,moonshine/tiny-streaming-zh,zh,259,,0,"ASR moonshine/tiny-streaming-zh zh #2 ms=259 partials=6 samples=74034 你好,这是Li Translator中文语音识别测试。"
+1,LOAD,moonshine/tiny-streaming-vi,,63,,0,LOAD moonshine/tiny-streaming-vi ms=63
+1,ASR,moonshine/tiny-streaming-vi,vi,261,,0,ASR moonshine/tiny-streaming-vi vi #1 ms=261 partials=7 samples=79924 xin chào tôi đang kiểm tra nhận dạng tiếng việt trên bờ ran lai tờ
+1,ASR,moonshine/tiny-streaming-vi,vi,237,,0,ASR moonshine/tiny-streaming-vi vi #2 ms=237 partials=7 samples=79924 xin chào tôi đang kiểm tra nhận dạng tiếng việt trên bờ ran lai tờ
+1,LOAD,moonshine/tiny-streaming-en,,70,,0,LOAD moonshine/tiny-streaming-en ms=70
+1,ASR,moonshine/tiny-streaming-en,en,182,,0,"ASR moonshine/tiny-streaming-en en #1 ms=182 partials=4 samples=49351 Hello, this is a V Translator and to NTES."
+1,ASR,moonshine/tiny-streaming-en,en,181,,0,"ASR moonshine/tiny-streaming-en en #2 ms=181 partials=4 samples=49351 Hello, this is a V Translator and to NTES."
+1,LOAD,whispernotes/cohere-transcribe-2-nano-coreml,,25454,,0,LOAD whispernotes/cohere-transcribe-2-nano-coreml ms=25454
+1,ASR,whispernotes/cohere-transcribe-2-nano-coreml,zh,257,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml zh #1 ms=257 partials=0 samples=74034 你好,这是V Translator中文语音识别测试。"
+1,ASR,whispernotes/cohere-transcribe-2-nano-coreml,zh,175,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml zh #2 ms=175 partials=0 samples=74034 你好,这是V Translator中文语音识别测试。"
+1,ASR,whispernotes/cohere-transcribe-2-nano-coreml,vi,186,,0,ASR whispernotes/cohere-transcribe-2-nano-coreml vi #1 ms=186 partials=0 samples=79924 Xin chào tôi đang kiểm tra nhận dạng tiếng Việt trên The Translator
+1,ASR,whispernotes/cohere-transcribe-2-nano-coreml,vi,183,,0,ASR whispernotes/cohere-transcribe-2-nano-coreml vi #2 ms=183 partials=0 samples=79924 Xin chào tôi đang kiểm tra nhận dạng tiếng Việt trên The Translator
+1,ASR,whispernotes/cohere-transcribe-2-nano-coreml,en,130,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml en #1 ms=130 partials=0 samples=49351 Hello, this is a V Translator end-to-end test."
+1,ASR,whispernotes/cohere-transcribe-2-nano-coreml,en,125,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml en #2 ms=125 partials=0 samples=49351 Hello, this is a V Translator end-to-end test."
+1,LOAD,suzuvoice/LMT-60-0.6B-mlx-8bit,,902,,0,LOAD suzuvoice/LMT-60-0.6B-mlx-8bit ms=902
+1,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,327,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=327 mlxLLM 不是1500万，而是150万越南盾。
+1,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,zh-vi,189,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit zh-vi ms=189 mlxLLM Giá đi đến sân bay là bao nhiêu?
+1,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,en-zh,292,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit en-zh ms=292 mlxLLM 请将订单 A-017 更改为 A-071。
+1,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,zh-en,259,,0,"MT suzuvoice/LMT-60-0.6B-mlx-8bit zh-en ms=259 mlxLLM This order has already been refunded, please do not repeat the deduction."
+1,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,139,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=139 mlxLLM 我想为两个人提供一个房间。
+1,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,272,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=272 mlxLLM 不是1500万，而是150万越南盾。
+1,LOAD,illitan/Hy-MT3-1.8B-4bit,,885,,0,LOAD illitan/Hy-MT3-1.8B-4bit ms=885
+1,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,420,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=420 mlxLLM 不是1500万，只有150万越南盾。
+1,MT,illitan/Hy-MT3-1.8B-4bit,zh-vi,413,,0,MT illitan/Hy-MT3-1.8B-4bit zh-vi ms=413 mlxLLM Xin hỏi đi sân bay tốn bao nhiêu tiền?
+1,MT,illitan/Hy-MT3-1.8B-4bit,en-zh,390,,0,MT illitan/Hy-MT3-1.8B-4bit en-zh ms=390 mlxLLM 请将订单A-017改为A-071。
+1,MT,illitan/Hy-MT3-1.8B-4bit,zh-en,508,,0,MT illitan/Hy-MT3-1.8B-4bit zh-en ms=508 mlxLLM This order has already been refunded; please do not apply a duplicate charge.
+1,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,320,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=320 mlxLLM 我想为你们安排一间房间。
+1,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,403,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=403 mlxLLM 不是1500万，只有150万越南盾。
+1,LOAD,Phonon,,5961,,0,LOAD Phonon ms=5961
+1,TTS,Phonon,,84,10,0,TTS Phonon #1 ms=84 first=10 frames=65280
+1,TTS,Phonon,,79,9,0,TTS Phonon #2 ms=79 first=9 frames=65280
+1,TTS,Phonon,,80,10,0,TTS Phonon #3 ms=80 first=10 frames=65280
+1,TTS,zh_CN-chaowen-hifi92,,569,,0,"TTS zh_CN-chaowen-hifi92 #1 ms=569 PiperNativeGenerationMetrics(firstChunkSeconds: 0.13765203952789307, totalGenerationSeconds: 0.13765299320220947, frames: 53504, chunks: 1, sampleRate: 22050)"
+1,TTS,zh_CN-chaowen-hifi92,,139,,0,"TTS zh_CN-chaowen-hifi92 #2 ms=139 PiperNativeGenerationMetrics(firstChunkSeconds: 0.13889598846435547, totalGenerationSeconds: 0.13889694213867188, frames: 52480, chunks: 1, sampleRate: 22050)"
+1,TTS,vi_VN-vais1000-hifi92,,577,,0,"TTS vi_VN-vais1000-hifi92 #1 ms=577 PiperNativeGenerationMetrics(firstChunkSeconds: 0.1814429759979248, totalGenerationSeconds: 0.1814439296722412, frames: 55040, chunks: 1, sampleRate: 22050)"
+1,TTS,vi_VN-vais1000-hifi92,,152,,0,"TTS vi_VN-vais1000-hifi92 #2 ms=152 PiperNativeGenerationMetrics(firstChunkSeconds: 0.14855897426605225, totalGenerationSeconds: 0.1485600471496582, frames: 52992, chunks: 1, sampleRate: 22050)"
+2,LOAD,moonshine/tiny-streaming-zh,,79,,0,LOAD moonshine/tiny-streaming-zh ms=79
+2,ASR,moonshine/tiny-streaming-zh,zh,241,,0,"ASR moonshine/tiny-streaming-zh zh #1 ms=241 partials=6 samples=74034 你好,这是Li Translator中文语音识别测试。"
+2,ASR,moonshine/tiny-streaming-zh,zh,194,,0,"ASR moonshine/tiny-streaming-zh zh #2 ms=194 partials=6 samples=74034 你好,这是Li Translator中文语音识别测试。"
+2,LOAD,moonshine/tiny-streaming-vi,,56,,0,LOAD moonshine/tiny-streaming-vi ms=56
+2,ASR,moonshine/tiny-streaming-vi,vi,206,,0,ASR moonshine/tiny-streaming-vi vi #1 ms=206 partials=7 samples=79924 xin chào tôi đang kiểm tra nhận dạng tiếng việt trên bờ ran lai tờ
+2,ASR,moonshine/tiny-streaming-vi,vi,209,,0,ASR moonshine/tiny-streaming-vi vi #2 ms=209 partials=7 samples=79924 xin chào tôi đang kiểm tra nhận dạng tiếng việt trên bờ ran lai tờ
+2,LOAD,moonshine/tiny-streaming-en,,62,,0,LOAD moonshine/tiny-streaming-en ms=62
+2,ASR,moonshine/tiny-streaming-en,en,173,,0,"ASR moonshine/tiny-streaming-en en #1 ms=173 partials=4 samples=49351 Hello, this is a V Translator and to NTES."
+2,ASR,moonshine/tiny-streaming-en,en,163,,0,"ASR moonshine/tiny-streaming-en en #2 ms=163 partials=4 samples=49351 Hello, this is a V Translator and to NTES."
+2,LOAD,whispernotes/cohere-transcribe-2-nano-coreml,,826,,0,LOAD whispernotes/cohere-transcribe-2-nano-coreml ms=826
+2,ASR,whispernotes/cohere-transcribe-2-nano-coreml,zh,251,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml zh #1 ms=251 partials=0 samples=74034 你好,这是V Translator中文语音识别测试。"
+2,ASR,whispernotes/cohere-transcribe-2-nano-coreml,zh,171,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml zh #2 ms=171 partials=0 samples=74034 你好,这是V Translator中文语音识别测试。"
+2,ASR,whispernotes/cohere-transcribe-2-nano-coreml,vi,186,,0,ASR whispernotes/cohere-transcribe-2-nano-coreml vi #1 ms=186 partials=0 samples=79924 Xin chào tôi đang kiểm tra nhận dạng tiếng Việt trên The Translator
+2,ASR,whispernotes/cohere-transcribe-2-nano-coreml,vi,176,,0,ASR whispernotes/cohere-transcribe-2-nano-coreml vi #2 ms=176 partials=0 samples=79924 Xin chào tôi đang kiểm tra nhận dạng tiếng Việt trên The Translator
+2,ASR,whispernotes/cohere-transcribe-2-nano-coreml,en,124,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml en #1 ms=124 partials=0 samples=49351 Hello, this is a V Translator end-to-end test."
+2,ASR,whispernotes/cohere-transcribe-2-nano-coreml,en,123,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml en #2 ms=123 partials=0 samples=49351 Hello, this is a V Translator end-to-end test."
+2,LOAD,suzuvoice/LMT-60-0.6B-mlx-8bit,,853,,0,LOAD suzuvoice/LMT-60-0.6B-mlx-8bit ms=853
+2,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,284,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=284 mlxLLM 不是1500万，而是150万越南盾。
+2,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,zh-vi,188,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit zh-vi ms=188 mlxLLM Giá đi đến sân bay là bao nhiêu?
+2,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,en-zh,276,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit en-zh ms=276 mlxLLM 请将订单 A-017 更改为 A-071。
+2,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,zh-en,247,,0,"MT suzuvoice/LMT-60-0.6B-mlx-8bit zh-en ms=247 mlxLLM This order has already been refunded, please do not repeat the deduction."
+2,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,140,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=140 mlxLLM 我想为两个人提供一个房间。
+2,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,259,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=259 mlxLLM 不是1500万，而是150万越南盾。
+2,LOAD,illitan/Hy-MT3-1.8B-4bit,,848,,0,LOAD illitan/Hy-MT3-1.8B-4bit ms=848
+2,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,413,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=413 mlxLLM 不是1500万，只有150万越南盾。
+2,MT,illitan/Hy-MT3-1.8B-4bit,zh-vi,405,,0,MT illitan/Hy-MT3-1.8B-4bit zh-vi ms=405 mlxLLM Xin hỏi đi sân bay tốn bao nhiêu tiền?
+2,MT,illitan/Hy-MT3-1.8B-4bit,en-zh,376,,0,MT illitan/Hy-MT3-1.8B-4bit en-zh ms=376 mlxLLM 请将订单A-017改为A-071。
+2,MT,illitan/Hy-MT3-1.8B-4bit,zh-en,499,,0,MT illitan/Hy-MT3-1.8B-4bit zh-en ms=499 mlxLLM This order has already been refunded; please do not apply a duplicate charge.
+2,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,318,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=318 mlxLLM 我想为你们安排一间房间。
+2,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,401,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=401 mlxLLM 不是1500万，只有150万越南盾。
+2,LOAD,Phonon,,636,,0,LOAD Phonon ms=636
+2,TTS,Phonon,,81,8,0,TTS Phonon #1 ms=81 first=8 frames=65280
+2,TTS,Phonon,,80,9,0,TTS Phonon #2 ms=80 first=9 frames=65280
+2,TTS,Phonon,,80,10,0,TTS Phonon #3 ms=80 first=10 frames=65280
+2,TTS,zh_CN-chaowen-hifi92,,571,,0,"TTS zh_CN-chaowen-hifi92 #1 ms=571 PiperNativeGenerationMetrics(firstChunkSeconds: 0.13733899593353271, totalGenerationSeconds: 0.13734006881713867, frames: 52480, chunks: 1, sampleRate: 22050)"
+2,TTS,zh_CN-chaowen-hifi92,,140,,0,"TTS zh_CN-chaowen-hifi92 #2 ms=140 PiperNativeGenerationMetrics(firstChunkSeconds: 0.14049303531646729, totalGenerationSeconds: 0.14049506187438965, frames: 52992, chunks: 1, sampleRate: 22050)"
+2,TTS,vi_VN-vais1000-hifi92,,564,,0,"TTS vi_VN-vais1000-hifi92 #1 ms=564 PiperNativeGenerationMetrics(firstChunkSeconds: 0.18540704250335693, totalGenerationSeconds: 0.1854081153869629, frames: 51712, chunks: 1, sampleRate: 22050)"
+2,TTS,vi_VN-vais1000-hifi92,,162,,0,"TTS vi_VN-vais1000-hifi92 #2 ms=162 PiperNativeGenerationMetrics(firstChunkSeconds: 0.15856194496154785, totalGenerationSeconds: 0.1585630178451538, frames: 54016, chunks: 1, sampleRate: 22050)"
+3,LOAD,moonshine/tiny-streaming-zh,,31,,0,LOAD moonshine/tiny-streaming-zh ms=31
+3,ASR,moonshine/tiny-streaming-zh,zh,216,,0,"ASR moonshine/tiny-streaming-zh zh #1 ms=216 partials=6 samples=74034 你好,这是Li Translator中文语音识别测试。"
+3,ASR,moonshine/tiny-streaming-zh,zh,240,,0,"ASR moonshine/tiny-streaming-zh zh #2 ms=240 partials=6 samples=74034 你好,这是Li Translator中文语音识别测试。"
+3,LOAD,moonshine/tiny-streaming-vi,,25,,0,LOAD moonshine/tiny-streaming-vi ms=25
+3,ASR,moonshine/tiny-streaming-vi,vi,210,,0,ASR moonshine/tiny-streaming-vi vi #1 ms=210 partials=7 samples=79924 xin chào tôi đang kiểm tra nhận dạng tiếng việt trên bờ ran lai tờ
+3,ASR,moonshine/tiny-streaming-vi,vi,211,,0,ASR moonshine/tiny-streaming-vi vi #2 ms=211 partials=7 samples=79924 xin chào tôi đang kiểm tra nhận dạng tiếng việt trên bờ ran lai tờ
+3,LOAD,moonshine/tiny-streaming-en,,21,,0,LOAD moonshine/tiny-streaming-en ms=21
+3,ASR,moonshine/tiny-streaming-en,en,176,,0,"ASR moonshine/tiny-streaming-en en #1 ms=176 partials=4 samples=49351 Hello, this is a V Translator and to NTES."
+3,ASR,moonshine/tiny-streaming-en,en,174,,0,"ASR moonshine/tiny-streaming-en en #2 ms=174 partials=4 samples=49351 Hello, this is a V Translator and to NTES."
+3,LOAD,whispernotes/cohere-transcribe-2-nano-coreml,,640,,0,LOAD whispernotes/cohere-transcribe-2-nano-coreml ms=640
+3,ASR,whispernotes/cohere-transcribe-2-nano-coreml,zh,245,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml zh #1 ms=245 partials=0 samples=74034 你好,这是V Translator中文语音识别测试。"
+3,ASR,whispernotes/cohere-transcribe-2-nano-coreml,zh,174,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml zh #2 ms=174 partials=0 samples=74034 你好,这是V Translator中文语音识别测试。"
+3,ASR,whispernotes/cohere-transcribe-2-nano-coreml,vi,192,,0,ASR whispernotes/cohere-transcribe-2-nano-coreml vi #1 ms=192 partials=0 samples=79924 Xin chào tôi đang kiểm tra nhận dạng tiếng Việt trên The Translator
+3,ASR,whispernotes/cohere-transcribe-2-nano-coreml,vi,186,,0,ASR whispernotes/cohere-transcribe-2-nano-coreml vi #2 ms=186 partials=0 samples=79924 Xin chào tôi đang kiểm tra nhận dạng tiếng Việt trên The Translator
+3,ASR,whispernotes/cohere-transcribe-2-nano-coreml,en,130,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml en #1 ms=130 partials=0 samples=49351 Hello, this is a V Translator end-to-end test."
+3,ASR,whispernotes/cohere-transcribe-2-nano-coreml,en,127,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml en #2 ms=127 partials=0 samples=49351 Hello, this is a V Translator end-to-end test."
+3,LOAD,suzuvoice/LMT-60-0.6B-mlx-8bit,,871,,0,LOAD suzuvoice/LMT-60-0.6B-mlx-8bit ms=871
+3,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,289,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=289 mlxLLM 不是1500万，而是150万越南盾。
+3,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,zh-vi,192,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit zh-vi ms=192 mlxLLM Giá đi đến sân bay là bao nhiêu?
+3,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,en-zh,278,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit en-zh ms=278 mlxLLM 请将订单 A-017 更改为 A-071。
+3,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,zh-en,250,,0,"MT suzuvoice/LMT-60-0.6B-mlx-8bit zh-en ms=250 mlxLLM This order has already been refunded, please do not repeat the deduction."
+3,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,140,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=140 mlxLLM 我想为两个人提供一个房间。
+3,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,265,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=265 mlxLLM 不是1500万，而是150万越南盾。
+3,LOAD,illitan/Hy-MT3-1.8B-4bit,,891,,0,LOAD illitan/Hy-MT3-1.8B-4bit ms=891
+3,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,417,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=417 mlxLLM 不是1500万，只有150万越南盾。
+3,MT,illitan/Hy-MT3-1.8B-4bit,zh-vi,412,,0,MT illitan/Hy-MT3-1.8B-4bit zh-vi ms=412 mlxLLM Xin hỏi đi sân bay tốn bao nhiêu tiền?
+3,MT,illitan/Hy-MT3-1.8B-4bit,en-zh,381,,0,MT illitan/Hy-MT3-1.8B-4bit en-zh ms=381 mlxLLM 请将订单A-017改为A-071。
+3,MT,illitan/Hy-MT3-1.8B-4bit,zh-en,501,,0,MT illitan/Hy-MT3-1.8B-4bit zh-en ms=501 mlxLLM This order has already been refunded; please do not apply a duplicate charge.
+3,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,322,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=322 mlxLLM 我想为你们安排一间房间。
+3,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,402,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=402 mlxLLM 不是1500万，只有150万越南盾。
+3,LOAD,Phonon,,656,,0,LOAD Phonon ms=656
+3,TTS,Phonon,,80,8,0,TTS Phonon #1 ms=80 first=8 frames=65280
+3,TTS,Phonon,,80,9,0,TTS Phonon #2 ms=80 first=9 frames=65280
+3,TTS,Phonon,,80,10,0,TTS Phonon #3 ms=80 first=10 frames=65280
+3,TTS,zh_CN-chaowen-hifi92,,574,,0,"TTS zh_CN-chaowen-hifi92 #1 ms=574 PiperNativeGenerationMetrics(firstChunkSeconds: 0.12469398975372314, totalGenerationSeconds: 0.12469601631164551, frames: 52224, chunks: 1, sampleRate: 22050)"
+3,TTS,zh_CN-chaowen-hifi92,,141,,0,"TTS zh_CN-chaowen-hifi92 #2 ms=141 PiperNativeGenerationMetrics(firstChunkSeconds: 0.14129400253295898, totalGenerationSeconds: 0.14129507541656494, frames: 53248, chunks: 1, sampleRate: 22050)"
+3,TTS,vi_VN-vais1000-hifi92,,607,,0,"TTS vi_VN-vais1000-hifi92 #1 ms=607 PiperNativeGenerationMetrics(firstChunkSeconds: 0.19450199604034424, totalGenerationSeconds: 0.19450390338897705, frames: 52992, chunks: 1, sampleRate: 22050)"
+3,TTS,vi_VN-vais1000-hifi92,,147,,0,"TTS vi_VN-vais1000-hifi92 #2 ms=147 PiperNativeGenerationMetrics(firstChunkSeconds: 0.14332497119903564, totalGenerationSeconds: 0.1433260440826416, frames: 52736, chunks: 1, sampleRate: 22050)"
+4,LOAD,moonshine/tiny-streaming-zh,,32,,0,LOAD moonshine/tiny-streaming-zh ms=32
+4,ASR,moonshine/tiny-streaming-zh,zh,207,,0,"ASR moonshine/tiny-streaming-zh zh #1 ms=207 partials=6 samples=74034 你好,这是Li Translator中文语音识别测试。"
+4,ASR,moonshine/tiny-streaming-zh,zh,229,,0,"ASR moonshine/tiny-streaming-zh zh #2 ms=229 partials=6 samples=74034 你好,这是Li Translator中文语音识别测试。"
+4,LOAD,moonshine/tiny-streaming-vi,,28,,0,LOAD moonshine/tiny-streaming-vi ms=28
+4,ASR,moonshine/tiny-streaming-vi,vi,223,,0,ASR moonshine/tiny-streaming-vi vi #1 ms=223 partials=7 samples=79924 xin chào tôi đang kiểm tra nhận dạng tiếng việt trên bờ ran lai tờ
+4,ASR,moonshine/tiny-streaming-vi,vi,213,,0,ASR moonshine/tiny-streaming-vi vi #2 ms=213 partials=7 samples=79924 xin chào tôi đang kiểm tra nhận dạng tiếng việt trên bờ ran lai tờ
+4,LOAD,moonshine/tiny-streaming-en,,21,,0,LOAD moonshine/tiny-streaming-en ms=21
+4,ASR,moonshine/tiny-streaming-en,en,178,,0,"ASR moonshine/tiny-streaming-en en #1 ms=178 partials=4 samples=49351 Hello, this is a V Translator and to NTES."
+4,ASR,moonshine/tiny-streaming-en,en,182,,0,"ASR moonshine/tiny-streaming-en en #2 ms=182 partials=4 samples=49351 Hello, this is a V Translator and to NTES."
+4,LOAD,whispernotes/cohere-transcribe-2-nano-coreml,,686,,0,LOAD whispernotes/cohere-transcribe-2-nano-coreml ms=686
+4,ASR,whispernotes/cohere-transcribe-2-nano-coreml,zh,253,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml zh #1 ms=253 partials=0 samples=74034 你好,这是V Translator中文语音识别测试。"
+4,ASR,whispernotes/cohere-transcribe-2-nano-coreml,zh,175,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml zh #2 ms=175 partials=0 samples=74034 你好,这是V Translator中文语音识别测试。"
+4,ASR,whispernotes/cohere-transcribe-2-nano-coreml,vi,195,,0,ASR whispernotes/cohere-transcribe-2-nano-coreml vi #1 ms=195 partials=0 samples=79924 Xin chào tôi đang kiểm tra nhận dạng tiếng Việt trên The Translator
+4,ASR,whispernotes/cohere-transcribe-2-nano-coreml,vi,183,,0,ASR whispernotes/cohere-transcribe-2-nano-coreml vi #2 ms=183 partials=0 samples=79924 Xin chào tôi đang kiểm tra nhận dạng tiếng Việt trên The Translator
+4,ASR,whispernotes/cohere-transcribe-2-nano-coreml,en,131,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml en #1 ms=131 partials=0 samples=49351 Hello, this is a V Translator end-to-end test."
+4,ASR,whispernotes/cohere-transcribe-2-nano-coreml,en,126,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml en #2 ms=126 partials=0 samples=49351 Hello, this is a V Translator end-to-end test."
+4,LOAD,suzuvoice/LMT-60-0.6B-mlx-8bit,,905,,0,LOAD suzuvoice/LMT-60-0.6B-mlx-8bit ms=905
+4,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,283,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=283 mlxLLM 不是1500万，而是150万越南盾。
+4,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,zh-vi,189,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit zh-vi ms=189 mlxLLM Giá đi đến sân bay là bao nhiêu?
+4,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,en-zh,276,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit en-zh ms=276 mlxLLM 请将订单 A-017 更改为 A-071。
+4,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,zh-en,249,,0,"MT suzuvoice/LMT-60-0.6B-mlx-8bit zh-en ms=249 mlxLLM This order has already been refunded, please do not repeat the deduction."
+4,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,138,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=138 mlxLLM 我想为两个人提供一个房间。
+4,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,261,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=261 mlxLLM 不是1500万，而是150万越南盾。
+4,LOAD,illitan/Hy-MT3-1.8B-4bit,,908,,0,LOAD illitan/Hy-MT3-1.8B-4bit ms=908
+4,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,413,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=413 mlxLLM 不是1500万，只有150万越南盾。
+4,MT,illitan/Hy-MT3-1.8B-4bit,zh-vi,412,,0,MT illitan/Hy-MT3-1.8B-4bit zh-vi ms=412 mlxLLM Xin hỏi đi sân bay tốn bao nhiêu tiền?
+4,MT,illitan/Hy-MT3-1.8B-4bit,en-zh,379,,0,MT illitan/Hy-MT3-1.8B-4bit en-zh ms=379 mlxLLM 请将订单A-017改为A-071。
+4,MT,illitan/Hy-MT3-1.8B-4bit,zh-en,500,,0,MT illitan/Hy-MT3-1.8B-4bit zh-en ms=500 mlxLLM This order has already been refunded; please do not apply a duplicate charge.
+4,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,319,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=319 mlxLLM 我想为你们安排一间房间。
+4,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,400,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=400 mlxLLM 不是1500万，只有150万越南盾。
+4,LOAD,Phonon,,646,,0,LOAD Phonon ms=646
+4,TTS,Phonon,,77,7,0,TTS Phonon #1 ms=77 first=7 frames=65280
+4,TTS,Phonon,,80,9,0,TTS Phonon #2 ms=80 first=9 frames=65280
+4,TTS,Phonon,,78,8,0,TTS Phonon #3 ms=78 first=8 frames=65280
+4,TTS,zh_CN-chaowen-hifi92,,610,,0,"TTS zh_CN-chaowen-hifi92 #1 ms=610 PiperNativeGenerationMetrics(firstChunkSeconds: 0.15075993537902832, totalGenerationSeconds: 0.15076088905334473, frames: 53760, chunks: 1, sampleRate: 22050)"
+4,TTS,zh_CN-chaowen-hifi92,,150,,0,"TTS zh_CN-chaowen-hifi92 #2 ms=150 PiperNativeGenerationMetrics(firstChunkSeconds: 0.15016698837280273, totalGenerationSeconds: 0.1501680612564087, frames: 52480, chunks: 1, sampleRate: 22050)"
+4,TTS,vi_VN-vais1000-hifi92,,602,,0,"TTS vi_VN-vais1000-hifi92 #1 ms=602 PiperNativeGenerationMetrics(firstChunkSeconds: 0.19589507579803467, totalGenerationSeconds: 0.19589710235595703, frames: 53760, chunks: 1, sampleRate: 22050)"
+4,TTS,vi_VN-vais1000-hifi92,,171,,0,"TTS vi_VN-vais1000-hifi92 #2 ms=171 PiperNativeGenerationMetrics(firstChunkSeconds: 0.16700100898742676, totalGenerationSeconds: 0.16700208187103271, frames: 53760, chunks: 1, sampleRate: 22050)"
+5,LOAD,moonshine/tiny-streaming-zh,,31,,0,LOAD moonshine/tiny-streaming-zh ms=31
+5,ASR,moonshine/tiny-streaming-zh,zh,215,,0,"ASR moonshine/tiny-streaming-zh zh #1 ms=215 partials=6 samples=74034 你好,这是Li Translator中文语音识别测试。"
+5,ASR,moonshine/tiny-streaming-zh,zh,237,,0,"ASR moonshine/tiny-streaming-zh zh #2 ms=237 partials=6 samples=74034 你好,这是Li Translator中文语音识别测试。"
+5,LOAD,moonshine/tiny-streaming-vi,,28,,0,LOAD moonshine/tiny-streaming-vi ms=28
+5,ASR,moonshine/tiny-streaming-vi,vi,215,,0,ASR moonshine/tiny-streaming-vi vi #1 ms=215 partials=7 samples=79924 xin chào tôi đang kiểm tra nhận dạng tiếng việt trên bờ ran lai tờ
+5,ASR,moonshine/tiny-streaming-vi,vi,213,,0,ASR moonshine/tiny-streaming-vi vi #2 ms=213 partials=7 samples=79924 xin chào tôi đang kiểm tra nhận dạng tiếng việt trên bờ ran lai tờ
+5,LOAD,moonshine/tiny-streaming-en,,21,,0,LOAD moonshine/tiny-streaming-en ms=21
+5,ASR,moonshine/tiny-streaming-en,en,177,,0,"ASR moonshine/tiny-streaming-en en #1 ms=177 partials=4 samples=49351 Hello, this is a V Translator and to NTES."
+5,ASR,moonshine/tiny-streaming-en,en,176,,0,"ASR moonshine/tiny-streaming-en en #2 ms=176 partials=4 samples=49351 Hello, this is a V Translator and to NTES."
+5,LOAD,whispernotes/cohere-transcribe-2-nano-coreml,,701,,0,LOAD whispernotes/cohere-transcribe-2-nano-coreml ms=701
+5,ASR,whispernotes/cohere-transcribe-2-nano-coreml,zh,242,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml zh #1 ms=242 partials=0 samples=74034 你好,这是V Translator中文语音识别测试。"
+5,ASR,whispernotes/cohere-transcribe-2-nano-coreml,zh,177,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml zh #2 ms=177 partials=0 samples=74034 你好,这是V Translator中文语音识别测试。"
+5,ASR,whispernotes/cohere-transcribe-2-nano-coreml,vi,200,,0,ASR whispernotes/cohere-transcribe-2-nano-coreml vi #1 ms=200 partials=0 samples=79924 Xin chào tôi đang kiểm tra nhận dạng tiếng Việt trên The Translator
+5,ASR,whispernotes/cohere-transcribe-2-nano-coreml,vi,186,,0,ASR whispernotes/cohere-transcribe-2-nano-coreml vi #2 ms=186 partials=0 samples=79924 Xin chào tôi đang kiểm tra nhận dạng tiếng Việt trên The Translator
+5,ASR,whispernotes/cohere-transcribe-2-nano-coreml,en,129,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml en #1 ms=129 partials=0 samples=49351 Hello, this is a V Translator end-to-end test."
+5,ASR,whispernotes/cohere-transcribe-2-nano-coreml,en,126,,0,"ASR whispernotes/cohere-transcribe-2-nano-coreml en #2 ms=126 partials=0 samples=49351 Hello, this is a V Translator end-to-end test."
+5,LOAD,suzuvoice/LMT-60-0.6B-mlx-8bit,,922,,0,LOAD suzuvoice/LMT-60-0.6B-mlx-8bit ms=922
+5,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,287,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=287 mlxLLM 不是1500万，而是150万越南盾。
+5,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,zh-vi,189,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit zh-vi ms=189 mlxLLM Giá đi đến sân bay là bao nhiêu?
+5,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,en-zh,276,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit en-zh ms=276 mlxLLM 请将订单 A-017 更改为 A-071。
+5,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,zh-en,249,,0,"MT suzuvoice/LMT-60-0.6B-mlx-8bit zh-en ms=249 mlxLLM This order has already been refunded, please do not repeat the deduction."
+5,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,139,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=139 mlxLLM 我想为两个人提供一个房间。
+5,MT,suzuvoice/LMT-60-0.6B-mlx-8bit,vi-zh,261,,0,MT suzuvoice/LMT-60-0.6B-mlx-8bit vi-zh ms=261 mlxLLM 不是1500万，而是150万越南盾。
+5,LOAD,illitan/Hy-MT3-1.8B-4bit,,926,,0,LOAD illitan/Hy-MT3-1.8B-4bit ms=926
+5,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,416,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=416 mlxLLM 不是1500万，只有150万越南盾。
+5,MT,illitan/Hy-MT3-1.8B-4bit,zh-vi,412,,0,MT illitan/Hy-MT3-1.8B-4bit zh-vi ms=412 mlxLLM Xin hỏi đi sân bay tốn bao nhiêu tiền?
+5,MT,illitan/Hy-MT3-1.8B-4bit,en-zh,381,,0,MT illitan/Hy-MT3-1.8B-4bit en-zh ms=381 mlxLLM 请将订单A-017改为A-071。
+5,MT,illitan/Hy-MT3-1.8B-4bit,zh-en,502,,0,MT illitan/Hy-MT3-1.8B-4bit zh-en ms=502 mlxLLM This order has already been refunded; please do not apply a duplicate charge.
+5,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,321,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=321 mlxLLM 我想为你们安排一间房间。
+5,MT,illitan/Hy-MT3-1.8B-4bit,vi-zh,403,,0,MT illitan/Hy-MT3-1.8B-4bit vi-zh ms=403 mlxLLM 不是1500万，只有150万越南盾。
+5,LOAD,Phonon,,660,,0,LOAD Phonon ms=660
+5,TTS,Phonon,,79,7,0,TTS Phonon #1 ms=79 first=7 frames=65280
+5,TTS,Phonon,,81,9,0,TTS Phonon #2 ms=81 first=9 frames=65280
+5,TTS,Phonon,,81,9,0,TTS Phonon #3 ms=81 first=9 frames=65280
+5,TTS,zh_CN-chaowen-hifi92,,619,,0,"TTS zh_CN-chaowen-hifi92 #1 ms=619 PiperNativeGenerationMetrics(firstChunkSeconds: 0.1489880084991455, totalGenerationSeconds: 0.14898991584777832, frames: 52480, chunks: 1, sampleRate: 22050)"
+5,TTS,zh_CN-chaowen-hifi92,,153,,0,"TTS zh_CN-chaowen-hifi92 #2 ms=153 PiperNativeGenerationMetrics(firstChunkSeconds: 0.1526890993118286, totalGenerationSeconds: 0.15269005298614502, frames: 51968, chunks: 1, sampleRate: 22050)"
+5,TTS,vi_VN-vais1000-hifi92,,621,,0,"TTS vi_VN-vais1000-hifi92 #1 ms=621 PiperNativeGenerationMetrics(firstChunkSeconds: 0.20602595806121826, totalGenerationSeconds: 0.20602798461914062, frames: 52992, chunks: 1, sampleRate: 22050)"
+5,TTS,vi_VN-vais1000-hifi92,,171,,0,"TTS vi_VN-vais1000-hifi92 #2 ms=171 PiperNativeGenerationMetrics(firstChunkSeconds: 0.16739404201507568, totalGenerationSeconds: 0.1673949956893921, frames: 52224, chunks: 1, sampleRate: 22050)"

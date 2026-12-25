@@ -1,0 +1,28 @@
+.DS_Store
+.build/
+.swiftpm/
+.ruff_cache/
+.superpowers/
+Build/
+DerivedData/
+Reports/
+xcuserdata/
+VTranslator.xcodeproj/xcuserdata/
+VTranslator.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+*.profraw
+*.ipa
+*.xcframework.zip
+__pycache__/
+*.pyc
+
+# Local Apple Developer signing overrides (copy from Config/LocalSigning.xcconfig.example)
+Config/LocalSigning.xcconfig
+
+# Externalized binary XCFrameworks (fetch via Scripts/fetch_binary_deps.sh)
+Packages/CrispASRRuntime/XCFrameworks/crispasr.xcframework/
+Packages/SherpaOnnxSwift/XCFrameworks/onnxruntime.xcframework/
+Packages/SherpaOnnxSwift/XCFrameworks/sherpa-onnx.xcframework/

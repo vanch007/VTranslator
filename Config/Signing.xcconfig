@@ -1,0 +1,9 @@
+// Shared signing defaults (no personal Apple Developer Team ID committed).
+// Copy Config/LocalSigning.xcconfig.example to Config/LocalSigning.xcconfig
+// and set your Team ID, bundle identifier prefix, and App Group ID.
+APP_BUNDLE_ID_PREFIX = com.vanch.V-Translator
+APP_GROUP_ID = group.com.vanch.VTranslator
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Automatic
+
+#include? "LocalSigning.xcconfig"

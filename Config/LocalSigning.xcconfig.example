@@ -1,0 +1,14 @@
+// Copy this file to Config/LocalSigning.xcconfig (ignored by git)
+// and fill in your Apple Developer Team ID and reverse-DNS identifier prefix.
+//
+// Free Personal Team notes:
+// - Select your Personal Team in Xcode -> Signing & Capabilities once, or copy
+//   your 10-character Team ID from Xcode -> Settings -> Accounts -> Manage Certificates.
+// - Choose a globally unique APP_BUNDLE_ID_PREFIX (for example com.yourhandle.VTranslator).
+// - If your free Personal Team cannot provision App Groups, remove the App Groups
+//   capability from the targets in Xcode; core offline ASR/translation/TTS modes still work.
+
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
+APP_BUNDLE_ID_PREFIX = com.yourname.VTranslator
+APP_GROUP_ID = group.$(APP_BUNDLE_ID_PREFIX)
+CODE_SIGN_STYLE = Automatic

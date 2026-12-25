@@ -1,0 +1,32 @@
+VTranslator
+Copyright (C) 2026 VTranslator Contributors
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See LICENSE for the full text.
+
+Project Lineage & Attribution
+-----------------------------
+VTranslator is an independent iOS application originally split from the iOS
+snapshot of niedev/RTranslator (https://github.com/niedev/RTranslator), which
+is licensed under the Apache License, Version 2.0.
+
+Third-Party Components & Model Weights
+--------------------------------------
+VTranslator links against open-source native runtimes and Swift packages
+(including piper1-gpl and espeak-ng under GPLv3, CrispASR/ggml under MIT,
+mlx-swift / mlx-swift-lm / mlx-audio-swift under MIT, sherpa-onnx under
+Apache 2.0, and ONNX Runtime under MIT). See THIRD_PARTY_LICENSES.md for the
+full component and model-weight license matrix.
+
+Important Model-Weight Notice
+-----------------------------
+Speech, translation, and TTS model weights are NOT distributed inside this
+repository (except the bundled DeepFilterNet3 denoiser asset under
+Sources/Resources/DeepFilterNet-mlx/v3/, dual-licensed MIT / Apache 2.0).
+Models are downloaded on demand from Hugging Face and remain subject to their
+upstream licenses. In particular, Meta MMS-TTS (used for optional/fallback
+Southeast Asian voices via willwade/mms-tts-multilingual-models-onnx) is
+licensed under CC-BY-NC 4.0 (Non-Commercial). Individual Piper voice weights
+carry distinct training-dataset licenses documented in each voice's MODEL_CARD.

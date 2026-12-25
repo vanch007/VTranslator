@@ -1,0 +1,271 @@
+name: VTranslator
+options:
+  bundleIdPrefix: com.example
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+targets:
+  VTranslator:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: Sources
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: "$(APP_BUNDLE_ID_PREFIX)"
+      MARKETING_VERSION: 1.0.2
+      CURRENT_PROJECT_VERSION: 27
+      CODE_SIGN_STYLE: Automatic
+      CODE_SIGN_ENTITLEMENTS: VTranslator.entitlements
+    dependencies:
+      - target: VTranslatorLiveActivityExtension
+        embed: true
+      - target: VTranslatorTranslationProviderExtension
+        embed: true
+      - target: VTranslatorScreenBroadcastExtension
+        embed: true
+      - target: VTranslatorScreenBroadcastSetupExtension
+        embed: true
+      - target: VTranslatorMediaShareExtension
+        embed: true
+      - package: mlx-audio-swift
+        product: MLXAudioCore
+      - package: mlx-audio-swift
+        product: MLXAudioSTS
+      - package: PiperNativeRuntime
+        product: PiperNativeRuntime
+      - package: SherpaOnnxSwift
+        product: SherpaOnnxC
+      - package: SherpaOnnxSwift
+        product: OnnxRuntimeBinary
+      - package: CrispASRRuntime
+        product: CrispASRRuntime
+      - package: mlx-swift-lm
+        product: MLXLMCommon
+      - package: mlx-swift-lm
+        product: MLXLLM
+      - package: mlx-swift-lm
+        product: MLXHuggingFace
+      - package: swift-huggingface
+        product: HuggingFace
+      - package: swift-transformers
+        product: Tokenizers
+    info:
+      path: Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        VTAppGroupIdentifier: "$(APP_GROUP_ID)"
+        UIRequiresFullScreen: true
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        NSSupportsLiveActivities: true
+        CFBundleURLTypes:
+          - CFBundleURLName: "$(PRODUCT_BUNDLE_IDENTIFIER)"
+            CFBundleURLSchemes:
+              - vtranslator
+        NSMicrophoneUsageDescription: VTranslator needs microphone access to transcribe speech for offline translation.
+        NSSpeechRecognitionUsageDescription: VTranslator uses speech recognition to convert spoken language into text for translation.
+        NSCameraUsageDescription: VTranslator uses the camera to capture text images for translation.
+        NSPhotoLibraryAddUsageDescription: VTranslator saves generated subtitled videos to your photo library when you ask it to.
+        NSBluetoothAlwaysUsageDescription: VTranslator uses Bluetooth to connect two nearby Apple devices for private translated conversations.
+        BGTaskSchedulerPermittedIdentifiers:
+          - "$(PRODUCT_BUNDLE_IDENTIFIER).media-processing"
+          - "$(PRODUCT_BUNDLE_IDENTIFIER).media-processing.*"
+        UIBackgroundModes:
+          - audio
+          - processing
+          - bluetooth-central
+          - bluetooth-peripheral
+  VTranslatorLiveActivityExtension:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: LiveActivityExtension
+      - path: Sources/LiveActivityShared
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: "$(APP_BUNDLE_ID_PREFIX).LiveActivityExtension"
+      CODE_SIGN_STYLE: Automatic
+      CODE_SIGN_ENTITLEMENTS: LiveActivityExtension/LiveActivityExtension.entitlements
+      APPLICATION_EXTENSION_API_ONLY: YES
+      MARKETING_VERSION: 1.0.2
+      CURRENT_PROJECT_VERSION: 27
+      OTHER_SWIFT_FLAGS: $(inherited) -DVTRANSLATOR_WIDGET_EXTENSION
+      SKIP_INSTALL: YES
+    info:
+      path: LiveActivityExtension/Info.plist
+      properties:
+        CFBundleDisplayName: VTranslator Island
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        VTAppGroupIdentifier: "$(APP_GROUP_ID)"
+        NSSupportsLiveActivities: true
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+  VTranslatorTranslationProviderExtension:
+    type: extensionkit-extension
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: TranslationProviderExtension
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: "$(APP_BUNDLE_ID_PREFIX).TranslationProvider"
+      CODE_SIGN_STYLE: Automatic
+      CODE_SIGN_ENTITLEMENTS: TranslationProviderExtension/TranslationProviderExtension.entitlements
+      APPLICATION_EXTENSION_API_ONLY: YES
+      MARKETING_VERSION: 1.0.2
+      CURRENT_PROJECT_VERSION: 27
+      SKIP_INSTALL: YES
+    dependencies:
+      - sdk: ExtensionKit.framework
+      - sdk: NaturalLanguage.framework
+      - sdk: SwiftUI.framework
+      - sdk: Translation.framework
+      - sdk: TranslationUIProvider.framework
+    info:
+      path: TranslationProviderExtension/Info.plist
+      properties:
+        CFBundleDisplayName: VTranslator Translate
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        VTAppGroupIdentifier: "$(APP_GROUP_ID)"
+        EXAppExtensionAttributes:
+          EXExtensionPointIdentifier: com.apple.public.translation-ui-provider
+  VTranslatorScreenBroadcastExtension:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: ScreenBroadcastExtension
+      - path: Sources/ScreenTranslatorShared
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: "$(APP_BUNDLE_ID_PREFIX).ScreenBroadcast"
+      CODE_SIGN_STYLE: Automatic
+      CODE_SIGN_ENTITLEMENTS: ScreenBroadcastExtension/ScreenBroadcastExtension.entitlements
+      APPLICATION_EXTENSION_API_ONLY: YES
+      MARKETING_VERSION: 1.0.2
+      CURRENT_PROJECT_VERSION: 27
+      SKIP_INSTALL: YES
+    dependencies:
+      - sdk: ReplayKit.framework
+      - sdk: CoreImage.framework
+      - sdk: CoreMedia.framework
+      - sdk: UIKit.framework
+    info:
+      path: ScreenBroadcastExtension/Info.plist
+      properties:
+        CFBundleDisplayName: VTranslator Screen Broadcast
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        VTAppGroupIdentifier: "$(APP_GROUP_ID)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.broadcast-services-upload
+          NSExtensionPrincipalClass: "$(PRODUCT_MODULE_NAME).SampleHandler"
+          RPBroadcastProcessMode: RPBroadcastProcessModeSampleBuffer
+  VTranslatorScreenBroadcastSetupExtension:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: ScreenBroadcastSetupExtension
+      - path: Sources/ScreenTranslatorShared
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: "$(APP_BUNDLE_ID_PREFIX).ScreenBroadcastSetup"
+      CODE_SIGN_STYLE: Automatic
+      CODE_SIGN_ENTITLEMENTS: ScreenBroadcastSetupExtension/ScreenBroadcastSetupExtension.entitlements
+      APPLICATION_EXTENSION_API_ONLY: YES
+      MARKETING_VERSION: 1.0.2
+      CURRENT_PROJECT_VERSION: 27
+      SKIP_INSTALL: YES
+    dependencies:
+      - sdk: ReplayKit.framework
+      - sdk: UIKit.framework
+    info:
+      path: ScreenBroadcastSetupExtension/Info.plist
+      properties:
+        CFBundleDisplayName: VTranslator Screen Broadcast
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        VTAppGroupIdentifier: "$(APP_GROUP_ID)"
+        NSExtension:
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsReplayKitStreaming: true
+          NSExtensionPointIdentifier: com.apple.broadcast-services-setupui
+          NSExtensionPrincipalClass: "$(PRODUCT_MODULE_NAME).BroadcastSetupViewController"
+  VTranslatorMediaShareExtension:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: MediaShareExtension
+      - path: Sources/Models/MediaShareInbox.swift
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: "$(APP_BUNDLE_ID_PREFIX).MediaShare"
+      CODE_SIGN_STYLE: Automatic
+      CODE_SIGN_ENTITLEMENTS: MediaShareExtension/MediaShareExtension.entitlements
+      APPLICATION_EXTENSION_API_ONLY: YES
+      MARKETING_VERSION: 1.0.2
+      CURRENT_PROJECT_VERSION: 27
+      SKIP_INSTALL: YES
+    info:
+      path: MediaShareExtension/Info.plist
+      properties:
+        CFBundleDisplayName: VTranslator
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        VTAppGroupIdentifier: "$(APP_GROUP_ID)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: "$(PRODUCT_MODULE_NAME).ShareViewController"
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsAudioWithMaxCount: 1
+              NSExtensionActivationSupportsMovieWithMaxCount: 1
+  VTranslatorTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: Tests
+    dependencies:
+      - target: VTranslator
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: "$(APP_BUNDLE_ID_PREFIX)Tests"
+      GENERATE_INFOPLIST_FILE: YES
+      CODE_SIGN_STYLE: Automatic
+
+schemes:
+  VTranslator:
+    build:
+      targets:
+        VTranslator: all
+        VTranslatorLiveActivityExtension: all
+        VTranslatorTranslationProviderExtension: all
+        VTranslatorScreenBroadcastExtension: all
+        VTranslatorScreenBroadcastSetupExtension: all
+        VTranslatorMediaShareExtension: all
+        VTranslatorTests: [test]
+    test:
+      targets:
+        - VTranslatorTests
+
+packages:
+  mlx-audio-swift:
+    path: Packages/mlx-audio-swift
+  mlx-swift-lm:
+    path: Packages/mlx-swift-lm
+  PiperNativeRuntime:
+    path: Packages/PiperNativeRuntime
+  SherpaOnnxSwift:
+    path: Packages/SherpaOnnxSwift
+  CrispASRRuntime:
+    path: Packages/CrispASRRuntime
+  swift-huggingface:
+    url: https://github.com/huggingface/swift-huggingface.git
+    from: 0.9.0
+  swift-transformers:
+    url: https://github.com/huggingface/swift-transformers.git
+    from: 1.3.0

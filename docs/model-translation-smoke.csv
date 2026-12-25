@@ -1,0 +1,22 @@
+model,source,target,input,output
+hyMT3,Chinese,Vietnamese,请问去机场要多少钱？,Xin hỏi đi sân bay tốn bao nhiêu tiền?
+hyMT3,Vietnamese,Chinese,Tôi muốn đặt một phòng cho hai người.,我想为你们安排一间房间。
+hyMT3,Vietnamese,Chinese,"Không phải 15 triệu, chỉ 1,5 triệu đồng.",不是1500万，只有150万越南盾。
+hyMT3,Chinese,Vietnamese,明天下午三点半之前别发货。,Không được giao hàng trước 3 giờ rưỡn chiều mai.
+hyMT3,Vietnamese,Chinese,"Gửi cho chị Hà ở quận 7, đừng gửi cho anh Hải.",寄给7区的Hà姐，不要寄给Hải哥。
+hyMT3,English,Chinese,Please change order A-017 to A-071.,请将订单A-017改为A-071。
+hyMT3,Chinese,English,这笔订单已经退款，请不要重复扣款。,This order has already been refunded; please do not apply a duplicate charge.
+lmt60,Chinese,Vietnamese,请问去机场要多少钱？,Giá đi đến sân bay là bao nhiêu?
+lmt60,Vietnamese,Chinese,Tôi muốn đặt một phòng cho hai người.,我想为两个人提供一个房间。
+lmt60,Vietnamese,Chinese,"Không phải 15 triệu, chỉ 1,5 triệu đồng.",不是1500万，而是150万越南盾。
+lmt60,Chinese,Vietnamese,明天下午三点半之前别发货。,Đừng giao hàng trước 3:30 chiều ngày mai.
+lmt60,Vietnamese,Chinese,"Gửi cho chị Hà ở quận 7, đừng gửi cho anh Hải.",请将此信息发送给位于第 7 区的 Ha 女士，而不是发送给 Hải先生。
+lmt60,English,Chinese,Please change order A-017 to A-071.,请将订单 A-017 更改为 A-071。
+lmt60,Chinese,English,这笔订单已经退款，请不要重复扣款。,"This order has already been refunded, please do not repeat the deduction."
+hyMT2,Chinese,Vietnamese,请问去机场要多少钱？,Xin hỏi đi sân bay tốn bao nhiêu tiền?
+hyMT2,Vietnamese,Chinese,Tôi muốn đặt một phòng cho hai người.,我想为两人安排一个房间。
+hyMT2,Vietnamese,Chinese,"Không phải 15 triệu, chỉ 1,5 triệu đồng.",不是150万，只是150千越南盾。
+hyMT2,Chinese,Vietnamese,明天下午三点半之前别发货。,Không gửi hàng trước 3 giờ 30 phút chiều ngày hôm sau.
+hyMT2,Vietnamese,Chinese,"Gửi cho chị Hà ở quận 7, đừng gửi cho anh Hải.",寄给7区的小河姐，不要寄给海哥。
+hyMT2,English,Chinese,Please change order A-017 to A-071.,请将订单A-017更改为A-071。
+hyMT2,Chinese,English,这笔订单已经退款，请不要重复扣款。,"This order has been refunded, please do not apply additional charges."
